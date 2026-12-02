@@ -1,0 +1,151 @@
+*{
+    padding: 0;
+    margin: 0;
+   
+}
+body{
+       background-color: rgb(238, 236, 236);
+}
+.name{
+    text-align: center;
+    margin-top: 10px;
+    color: rgb(3, 3, 94);
+}
+.input-section{
+text-align: center;
+margin-top: 20px;
+}
+#taskInput{
+    width: 650px;
+    height: 26px;
+    border-radius: 20px;
+    border-color: black ;
+}
+#addtaskBtn{
+width: 70px;
+height: 30px;
+color: white;
+background-color: rgb(3, 3, 77);
+border-radius: 20px;
+border: none;
+}
+.taskbar{
+    display: flex;
+   margin-top: 20px;
+}
+.tasks{
+    text-align: center;
+     margin:20px 20px 0 20px;
+    padding: 20px;
+    text-align: left;
+    line-height: 3;
+}
+.dot{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 5px;
+}
+.black{ background-color: #4b4a4a; }
+.green{ background-color: rgb(1, 107, 1); }
+.yellow{ background-color: rgb(214, 193, 2); }
+.red{ background-color: rgb(92, 1, 1); }
+
+.taskcontainer{
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 40px;
+    width: 70%;
+    margin-right: 10px;
+   height: auto;
+}
+table {
+    width: 100%;
+    background-color: #e4e2e2;
+    border-radius: 6px;
+    padding: 10px;
+}
+tbody{
+       height: 30px;
+       border-radius: 5px;
+}
+.task{
+     width: 25%;
+    background-color: #e4e2e2;
+    border-radius: 10px;
+     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+.task h3{
+      background-color: #dbd7d7;
+      padding: 10px;
+      border-radius: 10px 10px 0 0;
+      color: rgb(1, 1, 48) ;
+      height: 35px;
+}
+.done{
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+.high{ background-color: rgb(182, 212, 182) ; padding: 8px; border-radius: 6px;}
+.medium{ background-color: rgb(230, 222, 155); padding: 8px; border-radius: 6px;}
+.low{ background-color: rgb(221, 171, 171); padding: 8px; border-radius: 6px;}
+
+.deletebtn{
+    float: right !important;
+    background: none;
+    cursor: pointer;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.deletebtn svg{
+    fill: rgb(131, 6, 6);
+    width: 12px;
+    height: 12px;
+}
+#addtaskBtn{
+    cursor: pointer;
+}
+#taskInput:focus {
+    outline: none;
+    border: 1px solid rgb(3, 3, 77);
+    box-shadow: 0 0 4px rgba(3, 3, 77, 0.3);
+}
+#addtaskBtn:hover {
+    background-color: rgb(35, 35, 120);
+}
+
+@media (max-width: 768px) {
+    .taskbar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tasks {
+        margin: 10px;
+        padding: 10px;
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+    .taskcontainer {
+        width: 95%;
+        margin: 20px auto;
+        flex-direction: column;
+        gap: 15px;
+        box-sizing: border-box;
+    }
+
+    .task {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #taskInput {
+        width: 90%;
+        box-sizing: border-box;
+    }
+}
